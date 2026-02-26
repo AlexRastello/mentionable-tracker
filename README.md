@@ -166,9 +166,7 @@ The tracker is designed to have zero impact on your site:
 
 ## Links
 
-- [Mentionable Dashboard](https://app.mentionable.com)
-- [Documentation](https://docs.mentionable.com)
-- [Changelog](https://github.com/mentionable/tracker/releases)
+- [Mentionable Dashboard](https://mentionable.io)
 
 ## License
 
